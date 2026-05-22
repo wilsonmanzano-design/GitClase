@@ -11,6 +11,7 @@ public class Main
         System.out.println("otro nombre: ");
         nombre = sc.nextLine();
         System.out.println("hola " + nombre);
+        System.out.println("");
     }
 }
 
