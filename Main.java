@@ -19,6 +19,8 @@ public class Main
     {
         System.out.println("hola");
         System.out.println("mundo");
+        System.out.println();
+        System.out.println();
     }
 }
 
