@@ -15,5 +15,12 @@ public class Main
         System.out.println("");
         System.out.println("");
     }
+    public static void funcion()
+    {
+        System.out.println("hola");
+        System.out.println("mundo");
+        System.out.println();
+        System.out.println();
+    }
 }
 
