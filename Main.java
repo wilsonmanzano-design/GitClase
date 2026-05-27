@@ -17,7 +17,8 @@ public class Main
     }
     public static void funcion()
     {
-        
+        System.out.println("hola");
+        System.out.println("mundo");
     }
 }
 
